@@ -1,6 +1,4 @@
-# 🛡️ SentinelOps-AI
 
-**https://sentinel-ops-ai-iota.vercel.app/**
 
 > **Autonomous AI-powered log analysis and self-healing pipeline for AWS infrastructure.**  
 > Detects anomalies. Diagnoses root causes. Remediates — without waking anyone up.
@@ -189,9 +187,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 👤 Author
 
-**Vijay Rajesh R**  
 [GitHub](https://github.com/vijayrajeshr) · [LinkedIn](https://linkedin.com/in/vijayrajeshr)
 
 ---
