@@ -188,7 +188,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 
-[GitHub](https://github.com/vijayrajeshr) · [LinkedIn](https://linkedin.com/in/vijayrajeshr)
+[GitHub](https://github.com/HITESHsai01) · [LinkedIn](https://linkedin.com/in/hiteshsaib101)
 
 ---
 
